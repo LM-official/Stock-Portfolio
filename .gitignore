@@ -1,0 +1,4 @@
+# Private files
+stock.numbers
+!docs/example/stock.numbers
+docs/transactions
